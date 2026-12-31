@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Quartic Orientations and include the revision you used."
+type: software
+title: "Quartic Orientations"
+authors:
+  - family-names: Oak
+    given-names: Nick
+repository-code: "https://github.com/btw-research/quartic-orientations"
+abstract: "A 16-vertex counterexample to Conjecture 1 in arXiv:2609.06701v1, with an exact Python count and a Lean proof."
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
